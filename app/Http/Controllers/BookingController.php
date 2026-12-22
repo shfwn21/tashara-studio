@@ -127,7 +127,7 @@ class BookingController extends Controller
                 'total_price' => $package->price,
                 'dp_amount' => $package->dpAmount(),
                 'status' => 'menunggu_dp',
-                'dp_due_at' => now()->addHours((int) config('tama.dp_hours')),
+                'dp_due_at' => now()->addHours((int) config('tashara.dp_hours')),
             ]);
         });
 

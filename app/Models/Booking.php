@@ -155,7 +155,7 @@ class Booking extends Model
 
     public function whatsappLink(): string
     {
-        $text = "Halo Tama Studio, saya ingin bertanya tentang booking {$this->code}.";
-        return 'https://wa.me/' . config('tama.whatsapp') . '?text=' . rawurlencode($text);
+        $text = "Halo Tashara Studio, saya ingin bertanya tentang booking {$this->code}.";
+        return 'https://wa.me/' . config('tashara.whatsapp') . '?text=' . rawurlencode($text);
     }
 }

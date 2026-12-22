@@ -16,7 +16,7 @@ class PaymentController extends Controller
     {
         abort_unless($booking->user_id === $request->user()->id, 403);
 
-        $banks = collect(config('tama.banks'))->pluck('name')->all();
+        $banks = collect(config('tashara.banks'))->pluck('name')->all();
         $result = DB::transaction(function () use ($request, $booking, $banks) {
             $lockedBooking = Booking::query()->lockForUpdate()->findOrFail($booking->id);
             $type = $lockedBooking->nextPaymentType();

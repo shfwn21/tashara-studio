@@ -5,7 +5,7 @@
 <div class="container py-5">
     <div class="text-center mb-4">
         <span class="badge rounded-pill text-bg-warning mb-2">Cerita yang tertangkap kamera</span>
-        <h2 class="section-title mb-2">Portofolio <span>Tama Studio</span></h2>
+        <h2 class="section-title mb-2">Portofolio <span>Tashara Studio</span></h2>
         <p class="text-muted mb-0">Temukan inspirasi untuk momen spesialmu berikutnya.</p>
     </div>
     <form method="GET" action="{{ route('portfolio') }}" class="row g-2 justify-content-center mb-4">

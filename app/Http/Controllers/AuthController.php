@@ -52,7 +52,7 @@ class AuthController extends Controller
         Auth::login($user);
         $request->session()->regenerate();
 
-        return redirect()->route('home')->with('success', 'Akun berhasil dibuat. Selamat datang di Tama Studio!');
+        return redirect()->route('home')->with('success', 'Akun berhasil dibuat. Selamat datang di Tashara Studio!');
     }
 
     public function logout(Request $request)

@@ -76,10 +76,10 @@
             <div class="card border-0 shadow-sm sticky-top" style="top:90px"><div class="card-body">
                 <h5>Ringkasan Biaya</h5>
                 <div class="d-flex justify-content-between"><span>Total</span><strong id="sum-total">-</strong></div>
-                <div class="d-flex justify-content-between text-brand"><span>DP {{ config('tama.dp_percent') }}% (bayar sekarang)</span><strong id="sum-dp">-</strong></div>
+                <div class="d-flex justify-content-between text-brand"><span>DP {{ config('tashara.dp_percent') }}% (bayar sekarang)</span><strong id="sum-dp">-</strong></div>
                 <div class="d-flex justify-content-between text-muted"><span>Pelunasan</span><span id="sum-rest">-</span></div>
                 <hr>
-                <p class="small text-muted">DP harus dibayar maksimal {{ config('tama.dp_hours') }} jam setelah booking dibuat, jika tidak booking otomatis batal.</p>
+                <p class="small text-muted">DP harus dibayar maksimal {{ config('tashara.dp_hours') }} jam setelah booking dibuat, jika tidak booking otomatis batal.</p>
                 <button class="btn btn-brand w-100">Buat Booking</button>
             </div></div>
         </div>

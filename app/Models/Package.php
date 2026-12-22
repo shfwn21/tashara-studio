@@ -46,6 +46,6 @@ class Package extends Model
 
     public function dpAmount(): int
     {
-        return (int) round($this->price * config('tama.dp_percent') / 100);
+        return (int) round($this->price * config('tashara.dp_percent') / 100);
     }
 }

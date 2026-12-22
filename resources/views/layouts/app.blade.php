@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <meta name="description" content="@yield('meta_description', config('tama.tagline') . ' — layanan fotografi dan videografi profesional untuk momen spesialmu.')">
+    <meta name="description" content="@yield('meta_description', config('tashara.tagline') . ' — layanan fotografi dan videografi profesional untuk momen spesialmu.')">
     <meta name="theme-color" content="#111111">
-    <title>@yield('title', 'Tama Studio') - {{ config('tama.name') }}</title>
+    <title>@yield('title', 'Tashara Studio') - {{ config('tashara.name') }}</title>
     <link rel="icon" href="{{ asset('images/logo.png') }}">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -55,7 +55,7 @@
 <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="{{ route('home') }}">
-            <img src="{{ asset('images/logo.png') }}" alt="Logo" height="40"> Tama Studio
+            <img src="{{ asset('images/logo.png') }}" alt="Logo" height="40"> Tashara Studio
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Buka navigasi"><span class="navbar-toggler-icon"></span></button>
         <div class="collapse navbar-collapse" id="nav">
@@ -100,14 +100,14 @@
     <div class="container">
         <div class="row g-4">
             <div class="col-md-5">
-                <div class="d-flex align-items-center gap-2 mb-2"><img src="{{ asset('images/logo.png') }}" height="44" alt=""><h5 class="text-white mb-0">Tama Studio</h5></div>
-                <p class="small">{{ config('tama.tagline') }}</p>
+                <div class="d-flex align-items-center gap-2 mb-2"><img src="{{ asset('images/logo.png') }}" height="44" alt=""><h5 class="text-white mb-0">Tashara Studio</h5></div>
+                <p class="small">{{ config('tashara.tagline') }}</p>
             </div>
             <div class="col-md-4">
                 <h6 class="text-white">Hubungi Kami</h6>
                 <ul class="list-unstyled small">
-                    <li><a href="https://wa.me/{{ config('tama.whatsapp') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> {{ config('tama.whatsapp_display') }}</a></li>
-                    <li><a href="{{ config('tama.instagram') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i> {{ config('tama.instagram_handle') }}</a></li>
+                    <li><a href="https://wa.me/{{ config('tashara.whatsapp') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> {{ config('tashara.whatsapp_display') }}</a></li>
+                    <li><a href="{{ config('tashara.instagram') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i> {{ config('tashara.instagram_handle') }}</a></li>
                 </ul>
             </div>
             <div class="col-md-3">
@@ -120,11 +120,11 @@
             </div>
         </div>
         <hr class="border-secondary">
-        <p class="small text-center mb-0">&copy; {{ date('Y') }} Tama Studio. Muhammad Dhani Pratama (2024230002) &amp; Shafwan Fadhiil Ilham (2024230021) - Teknologi Informasi.</p>
+        <p class="small text-center mb-0">&copy; {{ date('Y') }} Tashara Studio. Muhammad Dhani Pratama (2024230002) &amp; Shafwan Fadhiil Ilham (2024230021) - Teknologi Informasi.</p>
     </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/{{ config('tama.whatsapp') }}?text={{ urlencode('Halo Tama Studio, saya ingin bertanya tentang jasa foto/video.') }}" target="_blank" rel="noopener noreferrer" title="Chat WhatsApp" aria-label="Chat Tama Studio melalui WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<a class="wa-float" href="https://wa.me/{{ config('tashara.whatsapp') }}?text={{ urlencode('Halo Tashara Studio, saya ingin bertanya tentang jasa foto/video.') }}" target="_blank" rel="noopener noreferrer" title="Chat WhatsApp" aria-label="Chat Tashara Studio melalui WhatsApp"><i class="bi bi-whatsapp"></i></a>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 @stack('scripts')

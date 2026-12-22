@@ -32,7 +32,7 @@
             <div class="card border-0 shadow-sm mb-3"><div class="card-body">
                 <h5>Ringkasan Pembayaran</h5>
                 <div class="d-flex justify-content-between"><span>Total</span><strong>{{ $money($booking->total_price) }}</strong></div>
-                <div class="d-flex justify-content-between"><span>DP ({{ config('tama.dp_percent') }}%)</span><span>{{ $money($booking->dp_amount) }}</span></div>
+                <div class="d-flex justify-content-between"><span>DP ({{ config('tashara.dp_percent') }}%)</span><span>{{ $money($booking->dp_amount) }}</span></div>
                 <div class="d-flex justify-content-between text-success"><span>Sudah terverifikasi</span><span>{{ $money($booking->paidAmount()) }}</span></div>
                 <div class="d-flex justify-content-between fw-bold"><span>Sisa tagihan</span><span>{{ $money($booking->remainingAmount()) }}</span></div>
             </div></div>
@@ -64,7 +64,7 @@
                 @endif
                 <p class="small">Transfer sesuai nominal ke salah satu rekening:</p>
                 <ul class="small">
-                    @foreach(config('tama.banks') as $bank)
+                    @foreach(config('tashara.banks') as $bank)
                         <li><strong>{{ $bank['name'] }}</strong> {{ $bank['number'] }} a.n. {{ $bank['holder'] }}</li>
                     @endforeach
                 </ul>
@@ -77,7 +77,7 @@
                         <div class="mb-2">
                             <label class="form-label small">Transfer ke bank</label>
                             <select name="method" class="form-select @error('method') is-invalid @enderror" required>
-                                @foreach(config('tama.banks') as $bank)<option value="{{ $bank['name'] }}" @selected(old('method') == $bank['name'])>{{ $bank['name'] }}</option>@endforeach
+                                @foreach(config('tashara.banks') as $bank)<option value="{{ $bank['name'] }}" @selected(old('method') == $bank['name'])>{{ $bank['name'] }}</option>@endforeach
                             </select>
                             @error('method')<div class="invalid-feedback">{{ $message }}</div>@enderror
                         </div>
@@ -98,7 +98,7 @@
             @elseif($booking->status === 'dibatalkan')
                 <div class="alert alert-danger">Booking ini dibatalkan.</div>
             @elseif($booking->status === 'selesai')
-                <div class="alert alert-secondary">Booking selesai. Terima kasih sudah memakai Tama Studio!</div>
+                <div class="alert alert-secondary">Booking selesai. Terima kasih sudah memakai Tashara Studio!</div>
             @else
                 <div class="alert alert-success">Pembayaran lunas. Sampai jumpa di hari sesi!</div>
             @endif

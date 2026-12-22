@@ -14,8 +14,8 @@ class DatabaseSeeder extends Seeder
     {
         // Akun admin (GANTI password setelah login pertama)
         User::updateOrCreate(
-            ['email' => 'admin@tamastudio.test'],
-            ['name' => 'Admin Tama Studio', 'phone' => '081234567890', 'password' => 'admin12345', 'role' => 'admin']
+            ['email' => 'admin@tasharastudio.test'],
+            ['name' => 'Admin Tashara Studio', 'phone' => '081234567890', 'password' => 'admin12345', 'role' => 'admin']
         );
 
         // Paket (harga contoh, bisa diubah dari menu Admin > Paket)
@@ -34,8 +34,8 @@ class DatabaseSeeder extends Seeder
 
         // Crew
         $crews = [
-            ['Dhani Pratama', 'fotografer', 'Portrait & Event', 'Founder Tama Studio.', '@prtm_studio'],
-            ['Shafwan Fadhiil Ilham', 'videografer', 'Cinematic & Event', 'Videografer Tama Studio.', null],
+            ['Dhani Pratama', 'fotografer', 'Portrait & Event', 'Fotografer Tashara Studio.', null],
+            ['Shafwan Fadhiil Ilham', 'videografer', 'Cinematic & Event', 'Videografer Tashara Studio.', null],
             ['Fotografer Contoh', 'fotografer', 'Produk & Wisuda', 'Data contoh, silakan edit/hapus.', null],
             ['Videografer Contoh', 'videografer', 'Wedding & Dokumenter', 'Data contoh, silakan edit/hapus.', null],
         ];

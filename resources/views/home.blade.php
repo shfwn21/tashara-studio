@@ -8,22 +8,22 @@
             <div class="col-lg-7">
                 <span class="badge bg-warning text-dark mb-3">Fotografi &amp; Videografi</span>
                 <h1 class="display-4 fw-bold">Abadikan momen,<br><span class="text-brand">ceritakan kisahmu.</span></h1>
-                <p class="lead text-white-50">{{ config('tama.tagline') }} Pilih paket, pilih fotografer &amp; videografer favoritmu, lalu booking langsung dari website.</p>
+                <p class="lead text-white-50">{{ config('tashara.tagline') }} Pilih paket, pilih fotografer &amp; videografer favoritmu, lalu booking langsung dari website.</p>
                 <div class="d-flex flex-wrap gap-2">
                     <a href="{{ route('booking.create') }}" class="btn btn-brand btn-lg"><i class="bi bi-calendar-plus"></i> Booking Sekarang</a>
                     <a href="{{ route('portfolio') }}" class="btn btn-outline-light btn-lg">Lihat Portofolio</a>
                 </div>
                 <div class="mt-4 d-flex flex-wrap gap-3 small">
-                    <a class="text-white text-decoration-none" href="https://wa.me/{{ config('tama.whatsapp') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp text-success"></i> {{ config('tama.whatsapp_display') }}</a>
-                    <a class="text-white text-decoration-none" href="{{ config('tama.instagram') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram text-danger"></i> {{ config('tama.instagram_handle') }}</a>
+                    <a class="text-white text-decoration-none" href="https://wa.me/{{ config('tashara.whatsapp') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp text-success"></i> {{ config('tashara.whatsapp_display') }}</a>
+                    <a class="text-white text-decoration-none" href="{{ config('tashara.instagram') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram text-danger"></i> {{ config('tashara.instagram_handle') }}</a>
                 </div>
             </div>
             <div class="col-lg-5">
                 <div class="hero-card text-center rounded-4 p-4 p-md-5">
-                    <img src="{{ asset('images/logo.png') }}" alt="Logo Tama Studio" class="img-fluid rounded-4 mb-4" style="max-width:260px;background:#fff;padding:12px">
+                    <img src="{{ asset('images/logo.png') }}" alt="Logo Tashara Studio" class="img-fluid rounded-4 mb-4" style="max-width:260px;background:#fff;padding:12px">
                     <div class="row g-2 text-start">
                         <div class="col-6"><div class="hero-detail rounded-3 p-3 h-100"><small class="text-white-50">Mulai booking</small><div class="fw-semibold"><i class="bi bi-calendar-check text-brand me-1"></i> Online</div></div></div>
-                        <div class="col-6"><div class="hero-detail rounded-3 p-3 h-100"><small class="text-white-50">Uang muka</small><div class="fw-semibold"><i class="bi bi-wallet2 text-brand me-1"></i> {{ config('tama.dp_percent') }}%</div></div></div>
+                        <div class="col-6"><div class="hero-detail rounded-3 p-3 h-100"><small class="text-white-50">Uang muka</small><div class="fw-semibold"><i class="bi bi-wallet2 text-brand me-1"></i> {{ config('tashara.dp_percent') }}%</div></div></div>
                     </div>
                 </div>
             </div>
@@ -41,7 +41,7 @@
 
 <section id="paket" class="container py-5">
     <h2 class="section-title text-center mb-1">Paket <span>Layanan</span></h2>
-    <p class="text-center text-muted mb-4">DP {{ config('tama.dp_percent') }}% untuk mengunci jadwal, sisanya dilunasi sebelum acara selesai.</p>
+    <p class="text-center text-muted mb-4">DP {{ config('tashara.dp_percent') }}% untuk mengunci jadwal, sisanya dilunasi sebelum acara selesai.</p>
     <div class="row g-4 justify-content-center">
         @forelse($packages as $p)
         <div class="col-md-6 col-lg-3">
@@ -72,9 +72,9 @@
             @foreach([
                 ['bi-person-plus', '1. Daftar / Masuk', 'Buat akun pelanggan.'],
                 ['bi-calendar-plus', '2. Isi Booking', 'Pilih paket, tanggal, dan crew.'],
-                ['bi-cash-coin', '3. Bayar DP ' . config('tama.dp_percent') . '%', 'Transfer & unggah bukti dalam ' . config('tama.dp_hours') . ' jam.'],
+                ['bi-cash-coin', '3. Bayar DP ' . config('tashara.dp_percent') . '%', 'Transfer & unggah bukti dalam ' . config('tashara.dp_hours') . ' jam.'],
                 ['bi-patch-check', '4. Jadwal Terkonfirmasi', 'Admin memverifikasi, jadwal terkunci.'],
-                ['bi-wallet2', '5. Pelunasan', 'Bayar sisa ' . (100 - config('tama.dp_percent')) . '% dan unggah bukti.'],
+                ['bi-wallet2', '5. Pelunasan', 'Bayar sisa ' . (100 - config('tashara.dp_percent')) . '% dan unggah bukti.'],
                 ['bi-camera', '6. Sesi Foto/Video', 'Crew datang, hasil kami kirim.'],
             ] as [$icon, $t, $d])
             <div class="col-6 col-lg-2">
@@ -84,7 +84,7 @@
             </div>
             @endforeach
         </div>
-        <p class="text-center small text-muted mt-4 mb-0">Jika DP belum dibayar dalam {{ config('tama.dp_hours') }} jam, booking otomatis dibatalkan dan jadwal dibuka kembali.</p>
+        <p class="text-center small text-muted mt-4 mb-0">Jika DP belum dibayar dalam {{ config('tashara.dp_hours') }} jam, booking otomatis dibatalkan dan jadwal dibuka kembali.</p>
     </div>
 </section>
 
@@ -122,7 +122,7 @@
 <section id="kontak" class="container py-5 text-center">
     <h2 class="section-title mb-3">Hubungi <span>Kami</span></h2>
     <p class="text-muted">Ada pertanyaan sebelum booking? Chat langsung.</p>
-    <a href="https://wa.me/{{ config('tama.whatsapp') }}" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg me-2"><i class="bi bi-whatsapp"></i> {{ config('tama.whatsapp_display') }}</a>
-    <a href="{{ config('tama.instagram') }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-lg"><i class="bi bi-instagram"></i> {{ config('tama.instagram_handle') }}</a>
+    <a href="https://wa.me/{{ config('tashara.whatsapp') }}" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg me-2"><i class="bi bi-whatsapp"></i> {{ config('tashara.whatsapp_display') }}</a>
+    <a href="{{ config('tashara.instagram') }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-lg"><i class="bi bi-instagram"></i> {{ config('tashara.instagram_handle') }}</a>
 </section>
 @endsection
