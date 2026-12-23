@@ -20,7 +20,7 @@
             </div>
             <div class="col-lg-5">
                 <div class="hero-card text-center rounded-4 p-4 p-md-5">
-                    <img src="{{ asset('images/logo.png') }}" alt="Logo Tashara Studio" class="img-fluid rounded-4 mb-4" style="max-width:260px;background:#fff;padding:12px">
+                    <img src="{{ asset('images/logo-tashara.png') }}" alt="Logo Tashara Studio" class="img-fluid rounded-4 mb-4" style="max-width:260px;background:#fff;padding:12px">
                     <div class="row g-2 text-start">
                         <div class="col-6"><div class="hero-detail rounded-3 p-3 h-100"><small class="text-white-50">Mulai booking</small><div class="fw-semibold"><i class="bi bi-calendar-check text-brand me-1"></i> Online</div></div></div>
                         <div class="col-6"><div class="hero-detail rounded-3 p-3 h-100"><small class="text-white-50">Uang muka</small><div class="fw-semibold"><i class="bi bi-wallet2 text-brand me-1"></i> {{ config('tashara.dp_percent') }}%</div></div></div>
