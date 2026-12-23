@@ -10,7 +10,7 @@ use Illuminate\Support\Facades\Route;
 
 // ---------- Publik ----------
 Route::get('/', [PageController::class, 'home'])->name('home');
-Route::get('/portofolio', [PageController::class, 'portfolio'])->name('portfolio');
+Route::get('/portofolio', [PageController::class, 'portofolio'])->name('portofolio');
 
 // ---------- Auth ----------
 Route::middleware('guest')->group(function () {
@@ -46,5 +46,5 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', AdminOnly::class])->
 
     Route::resource('crews', Admin\CrewController::class)->except('show');
     Route::resource('packages', Admin\PackageController::class)->except('show');
-    Route::resource('portfolios', Admin\PortfolioController::class)->except('show');
+    Route::resource('portofolios', Admin\PortofolioController::class)->except('show');
 });

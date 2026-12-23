@@ -33,8 +33,8 @@
         .section-title span { color: var(--brand); }
         .card-hover { transition: transform .2s ease, box-shadow .2s ease; }
         .card-hover:hover { transform: translateY(-4px); box-shadow: 0 .5rem 1.2rem rgba(0,0,0,.12); }
-        .portfolio-image, .portfolio-placeholder { width: 100%; height: clamp(150px, 24vw, 260px); object-fit: cover; }
-        .portfolio-placeholder { background-size: cover; }
+        .portofolio-image, .portofolio-placeholder { width: 100%; height: clamp(150px, 24vw, 260px); object-fit: cover; }
+        .portofolio-placeholder { background-size: cover; }
         .navbar-brand img { object-fit: contain; }
         .avatar { width: 64px; height: 64px; border-radius: 50%; background: var(--brand); color: #fff;
                   display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.3rem; }
@@ -50,7 +50,7 @@
     </style>
     @stack('styles')
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
 <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
     <div class="container">
@@ -62,7 +62,7 @@
             <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
                 <li class="nav-item"><a class="nav-link {{ request()->routeIs('home') ? 'active' : '' }}" href="{{ route('home') }}">Beranda</a></li>
                 <li class="nav-item"><a class="nav-link" href="{{ route('home') }}#paket">Paket</a></li>
-                <li class="nav-item"><a class="nav-link {{ request()->routeIs('portfolio') ? 'active' : '' }}" href="{{ route('portfolio') }}">Portofolio</a></li>
+                <li class="nav-item"><a class="nav-link {{ request()->routeIs('portofolio') ? 'active' : '' }}" href="{{ route('portofolio') }}">Portofolio</a></li>
                 <li class="nav-item"><a class="nav-link" href="{{ route('home') }}#tim">Tim</a></li>
                 <li class="nav-item"><a class="nav-link" href="{{ route('home') }}#kontak">Kontak</a></li>
                 @auth
@@ -86,7 +86,7 @@
     </div>
 </nav>
 
-<main id="main-content">
+<main id="main-content" class="flex-grow-1">
     @if(session('success') || session('error'))
         <div class="container mt-3">
             @if(session('success'))<div class="alert alert-success alert-dismissible fade show">{{ session('success') }}<button type="button" class="btn-close" data-bs-dismiss="alert"></button></div>@endif
@@ -113,7 +113,7 @@
             <div class="col-md-3">
                 <h6 class="text-white">Menu</h6>
                 <ul class="list-unstyled small">
-                    <li><a href="{{ route('portfolio') }}">Portofolio</a></li>
+                    <li><a href="{{ route('portofolio') }}">Portofolio</a></li>
                     <li><a href="{{ route('booking.create') }}">Booking</a></li>
                     <li><a href="{{ route('login') }}">Masuk</a></li>
                 </ul>

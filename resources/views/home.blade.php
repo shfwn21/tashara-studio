@@ -11,7 +11,7 @@
                 <p class="lead text-white-50">{{ config('tashara.tagline') }} Pilih paket, pilih fotografer &amp; videografer favoritmu, lalu booking langsung dari website.</p>
                 <div class="d-flex flex-wrap gap-2">
                     <a href="{{ route('booking.create') }}" class="btn btn-brand btn-lg"><i class="bi bi-calendar-plus"></i> Booking Sekarang</a>
-                    <a href="{{ route('portfolio') }}" class="btn btn-outline-light btn-lg">Lihat Portofolio</a>
+                    <a href="{{ route('portofolio') }}" class="btn btn-outline-light btn-lg">Lihat Portofolio</a>
                 </div>
                 <div class="mt-4 d-flex flex-wrap gap-3 small">
                     <a class="text-white text-decoration-none" href="https://wa.me/{{ config('tashara.whatsapp') }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp text-success"></i> {{ config('tashara.whatsapp_display') }}</a>
@@ -91,11 +91,11 @@
 <section class="container py-5">
     <h2 class="section-title text-center mb-4">Portofolio <span>Terbaru</span></h2>
     <div class="row g-3">
-        @foreach($portfolios as $item)
-            <div class="col-6 col-lg-4">@include('partials.portfolio-card', ['item' => $item])</div>
+        @foreach($portofolios as $item)
+            <div class="col-6 col-lg-4">@include('partials.portofolio-card', ['item' => $item])</div>
         @endforeach
     </div>
-    <div class="text-center mt-4"><a href="{{ route('portfolio') }}" class="btn btn-outline-dark">Lihat Semua</a></div>
+    <div class="text-center mt-4"><a href="{{ route('portofolio') }}" class="btn btn-outline-dark">Lihat Semua</a></div>
 </section>
 
 <section id="tim" class="bg-white py-5">

@@ -4,7 +4,7 @@ namespace Database\Seeders;
 
 use App\Models\Crew;
 use App\Models\Package;
-use App\Models\Portfolio;
+use App\Models\Portofolio;
 use App\Models\User;
 use Illuminate\Database\Seeder;
 
@@ -46,12 +46,12 @@ class DatabaseSeeder extends Seeder
         }
 
         // Portofolio contoh (tanpa gambar; unggah foto asli dari menu Admin > Portofolio)
-        if (Portfolio::count() === 0) {
+        if (Portofolio::count() === 0) {
             foreach ([
                 ['Golden Hour Portrait', 'Portrait'], ['Wisuda Kampus', 'Event'], ['Produk Kopi', 'Produk'],
                 ['Cinematic Trip', 'Video'], ['Prewedding Outdoor', 'Portrait'], ['Konser Mini', 'Event'],
             ] as [$title, $cat]) {
-                Portfolio::create(['title' => $title, 'category' => $cat, 'description' => 'Contoh karya.']);
+                Portofolio::create(['title' => $title, 'category' => $cat, 'description' => 'Contoh karya.']);
             }
         }
     }

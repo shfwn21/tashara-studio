@@ -31,7 +31,7 @@ return new class extends Migration
             $table->timestamps();
         });
 
-        Schema::create('portfolios', function (Blueprint $table) {
+        Schema::create('portofolios', function (Blueprint $table) {
             $table->id();
             $table->string('title');
             $table->string('category', 50);
@@ -77,7 +77,7 @@ return new class extends Migration
     {
         Schema::dropIfExists('payments');
         Schema::dropIfExists('bookings');
-        Schema::dropIfExists('portfolios');
+        Schema::dropIfExists('portofolios');
         Schema::dropIfExists('packages');
         Schema::dropIfExists('crews');
     }

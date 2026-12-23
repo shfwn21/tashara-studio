@@ -8,9 +8,9 @@
 @endphp
 <div class="card border-0 shadow-sm card-hover h-100 overflow-hidden">
     @if($item->imageUrl())
-        <img src="{{ $item->imageUrl() }}" class="card-img-top portfolio-image" alt="{{ $item->title }}" loading="lazy">
+        <img src="{{ $item->imageUrl() }}" class="card-img-top portofolio-image" alt="{{ $item->title }}" loading="lazy">
     @else
-        <div class="portfolio-placeholder d-flex align-items-center justify-content-center text-white" style="background:{{ $grads[$item->id % 4] }}">
+        <div class="portofolio-placeholder d-flex align-items-center justify-content-center text-white" style="background:{{ $grads[$item->id % 4] }}">
             <i class="bi bi-camera fs-1"></i>
         </div>
     @endif
