@@ -7,7 +7,7 @@
     <meta name="description" content="@yield('meta_description', config('tashara.tagline') . ' — layanan fotografi dan videografi profesional untuk momen spesialmu.')">
     <meta name="theme-color" content="#111111">
     <title>@yield('title', 'Tashara Studio') - {{ config('tashara.name') }}</title>
-    <link rel="icon" href="{{ asset('images/logo-tashara.png') }}">
+    <link rel="icon" href="{{ asset('images/logo.tashara2.png') }}">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <style>
@@ -54,9 +54,11 @@
 <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
 <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
     <div class="container">
-        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="{{ route('home') }}">
-            <img src="{{ asset('images/logo-tashara.png') }}" alt="Logo" height="40"> Tashara Studio
-        </a>
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold py-0" href="{{ route('home') }}">
+   <img src="{{ asset('images/logo.tashara2.png') }}"
+     alt="Tashara Studio"
+     style="height: 68px !important; max-height: 72px !important; width: auto !important; object-fit: contain;">
+</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Buka navigasi"><span class="navbar-toggler-icon"></span></button>
         <div class="collapse navbar-collapse" id="nav">
             <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
@@ -100,7 +102,7 @@
     <div class="container">
         <div class="row g-4">
             <div class="col-md-5">
-                <div class="d-flex align-items-center gap-2 mb-2"><img src="{{ asset('images/logo-tashara.png') }}" height="44" alt=""><h5 class="text-white mb-0">Tashara Studio</h5></div>
+                <div class="d-flex align-items-center gap-2 mb-2"><img src="{{ asset('images/logo.tashara2.png') }}" height="44" alt="">=""><h5 class="text-white mb-0">Tashara Studio</h5></div>
                 <p class="small">{{ config('tashara.tagline') }}</p>
             </div>
             <div class="col-md-4">
