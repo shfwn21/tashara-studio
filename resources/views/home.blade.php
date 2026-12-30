@@ -20,7 +20,7 @@
             </div>
             <div class="col-lg-5">
                 <div class="hero-card text-center rounded-4 p-4 p-md-5">
-                   <img src="{{ asset('images/logo.tashara2.png') }}"
+                   <img src="{{ asset('images/logo-tashara2.webp') }}"
                 alt="Logo Tashara Studio"
             class="img-fluid rounded-4 mb-4"
              style="max-width:260px;background:#ffffff;padding:14px;">
