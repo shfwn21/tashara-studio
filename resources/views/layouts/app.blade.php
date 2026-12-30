@@ -55,7 +55,7 @@
 <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center gap-2 fw-bold py-0" href="{{ route('home') }}">
-   <img src="{{ asset('images/logo.tashara2.png') }}"
+   <img src="{{ asset('images/logo-tashara2.webp') }}"
      alt="Tashara Studio"
      style="height: 68px !important; max-height: 72px !important; width: auto !important; object-fit: contain;">
 </a>
